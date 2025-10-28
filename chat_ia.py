@@ -9,7 +9,7 @@ load_dotenv()
 api_key = os.getenv("GOOGLE_API_KEY")
 
 if not api_key:
-    raise ValueError("API_KEY não encontrada no .env")
+    raise ValueError("API_KEY não encontrada no .env!")
 
 genai.configure(api_key=api_key)
 model = genai.GenerativeModel("models/gemini-2.5-pro") 
