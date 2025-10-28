@@ -3,6 +3,8 @@ import google.generativeai as genai
 from PyPDF2 import PdfReader
 from dotenv import load_dotenv
 
+# pip install google-generativeai PyPDF2 python-dotenv
+
 # Configurar a Chave da API e Modelo do Gemini
 
 load_dotenv()
